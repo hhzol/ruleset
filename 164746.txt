@@ -1,10 +1,2 @@
 172.64.229.35:443#cloudflare (ip.164746.xyz) 1
-104.18.32.167:443#cloudflare (ip.164746.xyz) 2
-172.64.146.193:443#cloudflare (ip.164746.xyz) 3
-104.18.46.108:443#cloudflare (ip.164746.xyz) 4
-172.64.152.1:443#cloudflare (ip.164746.xyz) 5
-172.64.149.201:443#cloudflare (ip.164746.xyz) 6
-172.64.156.207:443#cloudflare (ip.164746.xyz) 7
-172.64.146.0:443#cloudflare (ip.164746.xyz) 8
-172.64.159.164:443#cloudflare (ip.164746.xyz) 9
-172.64.144.176:443#cloudflare (ip.164746.xyz) 10
+172.64.229.154:443#cloudflare (ip.164746.xyz) 2
