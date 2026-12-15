@@ -1,10 +1,3 @@
-[2803:f800:51:7cc7:a4a3:1f06:8105:4e21]:443#bestcfv6
-[2803:f800:51:17ce:535a:870d:52aa:8693]:443#bestcfv6
-[2803:f800:51:17ce:535a:fc95:c269:c08b]:443#bestcfv6
-[2803:f800:51:7cc7:56aa:6d2d:1fd7:169f]:443#bestcfv6
-[2606:4700::e095:8613:d034]:443#bestcfv6
-[2606:4700:0:69fd:a83b:b14:f5f1:c7d4]:443#bestcfv6
-[2803:f800:51:17ce:eeb8:b821:199:c2bd]:443#bestcfv6
-[2803:f800:51:7cc7:a4a3:1f06:95d1:aa7]:443#bestcfv6
-[2803:f800:51:17ce:ee6d:bdc6:becf:9fed]:443#bestcfv6
-[2606:4700::f841:c6aa:38f5:f47c]:443#bestcfv6
+[2606:4700:0:faa3:32d4:a945:3fa4:d0d5]:443#bestcfv6
+[2606:4700::d38d:b20f:a26f]:443#bestcfv6
+[2606:4700::e6:5e28:6e4c]:443#bestcfv6
